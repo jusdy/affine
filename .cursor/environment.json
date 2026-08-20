@@ -1,0 +1,4 @@
+{
+  "name": "Affine",
+  "install": "bash .cursor/install.sh"
+}
